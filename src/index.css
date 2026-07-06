@@ -99,7 +99,7 @@ body {
   -webkit-backdrop-filter: saturate(1.4) blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.ek-head-in { padding: 14px 18px 12px; }
+.ek-head-in { padding: calc(14px + env(safe-area-inset-top, 0px)) 18px 12px; }
 .ek-brand { display: flex; align-items: center; gap: 9px; }
 .ek-logo {
   width: 30px; height: 30px; border-radius: 9px;
